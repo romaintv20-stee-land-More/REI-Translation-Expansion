@@ -11,9 +11,9 @@ Independent, work-in-progress localization add-on for [Roughly Enough Items (REI
 
 ## Status
 
-Development only. 28 supplemental locale files are structurally complete for REI 26.3.824, with 8,596 entries including regional adaptations. Fabric and NeoForge development JARs have passed static checks; in-game testing and linguistic review remain pending. No release binaries have been published.
+Development only. 31 supplemental locale files are structurally complete for REI 26.3.824, with 10,049 entries including regional adaptations. Fabric and NeoForge development JARs have passed static checks; in-game testing and linguistic review remain pending. No release binaries have been published.
 
-See [development batch 06](reports/development-batch-06.md), the [initial development audit](reports/initial-development-audit.md) and [compatibility candidate matrix](reports/compatibility-candidates.csv). The initial compatibility inventory is based on publicly listed upstream versions; historical licenses, actual artifact metadata, dependency ranges and in-game behavior must be checked before release.
+See [development batch 07](reports/development-batch-07.md), the [initial development audit](reports/initial-development-audit.md) and [compatibility candidate matrix](reports/compatibility-candidates.csv). The initial compatibility inventory is based on publicly listed upstream versions; historical licenses, actual artifact metadata, dependency ranges and in-game behavior must be checked before release.
 
 ## Development
 
