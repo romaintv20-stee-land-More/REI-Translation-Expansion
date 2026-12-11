@@ -1,0 +1,7 @@
+# Development batch 08
+
+Added Norwegian Nynorsk (519 adapted entries), Finnish (520), Romanian (520), and Hungarian (520): 2,079 additional entries, cumulative 12,128 entries across 35 supplemental locale files. All 520 reference keys are present per locale; Nynorsk retains one upstream English value (`config.roughlyenoughitems.filteringScreen`, `Customized Filtering`) because the overlay intentionally never replaces existing official keys. Thus key coverage does not guarantee complete linguistic localization. 36/145 target locales have full key coverage including original English; 54,200 target entries remain missing. Zero structural audit issues and no collisions with official keys. Eight unit tests passed.
+
+All 84 candidate Minecraft/loader pairs audited; 51 pairs have full key coverage for the 35 translated/adapted locales. 747,844 reusable entries and 105,768 still missing across these locales and historical pairs. Counts include repetition across targets, not independent translations or verified runtime compatibility. Historical license holds unchanged.
+
+Both Minecraft 26.3 development JARs rebuilt and statically validated. Fabric SHA-256: `97c7d063a6cd13c5b3537600461383cc1a610569891a1b853b3723ea9d1ddb16`. NeoForge SHA-256: `185b49c76e7ae98217c29d7c1d43e60eb62a74db41ad2cd02fdf4044dcf84de1`. Runtime testing and linguistic review remain pending. No release binaries published.
