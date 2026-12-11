@@ -1,0 +1,7 @@
+# Development batch 12
+
+Added Albanian, Belarusian Cyrillic, Belarusian Latin (Łacinka), and Welsh (520 keys each): 2,080 additional locale entries. Albanian, Belarusian Cyrillic and Welsh were newly authored; Belarusian Latin is a script adaptation using context-sensitive Latin alphabet conversion. Cumulative 21,807 entries across 54 supplemental locale files. All 520 reference keys covered in each new locale; 55/145 target locales have full key coverage including original English, and 44,521 target entries remain missing. Zero structural audit issues and no collisions with official keys. All four new files passed command and identifier checks. Eight unit tests passed.
+
+All 84 candidate Minecraft/loader pairs audited; 51 pairs have full key coverage for the 54 translated/adapted locales. 1,360,376 reusable entries and 169,698 still missing across these locales and historical pairs. Counts include repetition across targets, not independent translations or verified runtime compatibility. Historical license holds unchanged.
+
+Both Minecraft 26.3 development JARs rebuilt and statically validated. Fabric SHA-256: `e5bd383c1e5f09576c42c14295a357d570e8e02e02356d90bd0b6db98399419c`. NeoForge SHA-256: `d9919c940aa07566367d50bb89b0569e1217a8e9312bdce7f134fd8018eb35a3`. Runtime testing and linguistic review, including the Łacinka adaptation, remain pending. No release binaries published. Basque and Irish remain pending.
