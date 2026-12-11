@@ -1,0 +1,7 @@
+# Development batch 11
+
+Added Catalan, Galician, Macedonian, Valencian and Bosnian (520 keys each): 2,600 additional locale entries. Catalan, Galician and Macedonian were newly authored; Valencian and Bosnian are regional/closely related language adaptations, with 45 and 80 values changed from Catalan and Croatian respectively. The other values remain shared where appropriate. Cumulative 19,727 entries across 50 supplemental locale files. All 520 reference keys covered in each new locale; 51/145 target locales have full key coverage including original English, and 46,601 target entries remain missing. Zero structural audit issues and no collisions with official keys. All five new files passed command and identifier checks. Eight unit tests passed.
+
+All 84 candidate Minecraft/loader pairs audited; 51 pairs have full key coverage for the 50 translated/adapted locales. 1,227,876 reusable entries and 155,258 still missing across these locales and historical pairs. Counts include repetition across targets, not independent translations or verified runtime compatibility. Historical license holds unchanged.
+
+Both Minecraft 26.3 development JARs rebuilt and statically validated. Fabric SHA-256: `f89fc1aa7a74afb1ac521bc59884e3010e79a1c5d853abe42e730679e64d27fa`. NeoForge SHA-256: `6030599bce2d726512e84d38a3fd31e180782b2a5b3c39a2c897efcc9e0e9b85`. Runtime testing and linguistic review remain pending. No release binaries published. Albanian and Belarusian (Cyrillic and Latin) remain pending.
