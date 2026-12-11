@@ -1,0 +1,22 @@
+{
+  "text.rei.recipes.not.full.title": "配方数据不完整警告",
+  "text.rei.recipes.not.full.desc": "REI 无法访问全部配方数据！\n你可以尝试以下操作：\n• 如果你在原版服务器上拥有管理员权限，执行 %s 可解锁部分配方。\n• 如果你在模组服务器上游玩，请让服主在服务器上安装 REI。",
+  "text.rei.recipes.not.full.desc.command": "/recipe give @p *",
+  "text.rei.recipes.not.full.button.okay": "好的，我明白了！",
+  "text.rei.display_registry_analysis": "显示项注册表分析",
+  "text.rei.display_registry_analysis.displays": "%d 个显示项",
+  "config.rei.options.groups.accessibility.inventory_search": "物品栏搜索",
+  "config.rei.options.accessibility.inventory_search_mode": "模式",
+  "config.rei.options.accessibility.inventory_search_mode.desc": "物品栏搜索可帮助你快速找到物品栏中的物品。\n双击搜索栏可开启或关闭此功能。",
+  "config.rei.options.accessibility.inventory_search_darken_opacity": "暗色遮罩不透明度",
+  "config.rei.options.accessibility.inventory_search_darken_opacity.desc": "不符合搜索条件的物品上暗色遮罩的不透明度。",
+  "config.rei.options.accessibility.inventory_search_opacity": "高亮不透明度",
+  "config.rei.options.accessibility.inventory_search_opacity.desc": "符合搜索条件的物品上绿色遮罩的不透明度。",
+  "config.rei.options.filtering.force_local_recipes": "本地配方备用方案",
+  "config.rei.options.filtering.force_local_recipes.desc": "对于不发送配方数据的多人服务器（例如 2b2t），使用客户端自己的数据包生成配方显示项。§e自动：在服务器同步配方前，加载本地配方作为备用。§e始终：即使服务器提供了配方，也加载本地配方。§e从不：关闭。§e警告：某些配方可能不存在于服务器上。",
+  "config.rei.value.filtering.force_local_recipes.never": "从不",
+  "config.rei.value.filtering.force_local_recipes.auto": "自动",
+  "config.rei.value.filtering.force_local_recipes.always": "始终",
+  "config.rei.options.debug.display_registry_analysis": "显示项注册表分析",
+  "config.rei.options.debug.display_registry_analysis.desc": "详细列出各类别中的显示项注册情况。"
+}
