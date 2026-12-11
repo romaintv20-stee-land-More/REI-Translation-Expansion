@@ -170,5 +170,6 @@
   "config.rei.options.reset.reload_search.desc": "Restablece todas las cachés de búsqueda. Se reconstruirán antes de la primera búsqueda tras la recarga.",
   "config.rei.options.reset.reset_all_options": "Restablecer todas las opciones",
   "config.rei.options.reset.reset_all_options.desc": "Esta operación es extremadamente destructiva. Restablece todas las opciones de REI a sus valores de fábrica y no se puede deshacer.",
-  "config.roughlyenoughitems.configureCategories.visibility.false": "Desactivado"
+  "config.roughlyenoughitems.configureCategories.visibility.false": "Desactivado",
+  "config.rei.options.debug.search_performance": "Rendimiento de la búsqueda"
 }
