@@ -1,0 +1,15 @@
+{
+  "minecraft": "26.3",
+  "loader": "fabric",
+  "upstream_project": "Roughly Enough Items",
+  "upstream_id": "rKsAE6bX",
+  "upstream_version": "26.3.824",
+  "upstream_filename": "RoughlyEnoughItems-26.3.824.jar",
+  "sha512": "7724d8e8dc50248641686c878b6b60736572c49e0cd8c71640c1c57fe85aed9941cad8ff7806b923903253da3540ff3df9bf619d701f50b904990fa7cdd59ee9",
+  "upstream_license": "MIT",
+  "license_verified_from": "fabric.mod.json and LICENSE inside SHA-512 verified upstream archive",
+  "language_namespace": "roughlyenoughitems",
+  "english_keys": 520,
+  "runtime_status": "NOT_TESTED",
+  "release_allowed": false
+}
