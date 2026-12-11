@@ -1,0 +1,7 @@
+cache/
+upstream/
+__pycache__/
+*.jar
+*.zip
+build/
+reports/local/
