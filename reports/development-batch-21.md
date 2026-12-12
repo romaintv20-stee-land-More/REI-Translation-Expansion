@@ -1,0 +1,7 @@
+# Development batch 21
+
+Added Tatar, Bashkir, Latin and Yiddish (520 keys each): 2,080 additional authored entries. Cumulative 43,323 entries across 99 supplemental locale files. Full key coverage for 100/145 target locales including original English; 23,005 target entries remain missing. Zero structural audit issues and no collisions with official keys. All four new files passed command, identifier and ordered format placeholder checks against the English reference. Three Bashkir cursor-related strings were polished before validation. Eight unit tests passed.
+
+All 84 candidate Minecraft/loader pairs audited; 51 pairs have full key coverage for the 99 translated/adapted locales. 2,713,295 reusable entries and 352,231 still missing across these locales and historical pairs. Counts include repetition across targets, not independent translations or verified runtime compatibility. Historical license holds unchanged.
+
+Both Minecraft 26.3 development JARs rebuilt and statically validated. Fabric SHA-256: `552c88f52ca249d45dd1813e9ba6642445bacc185202fafb3b20588f8989877d`. NeoForge SHA-256: `cf8ab3f96313abb6b0dffc68503795a85398c5155a0b458bffb0b2050a22c78f`. Native-speaker or specialist linguistic review and in-game validation are pending; Yiddish right-to-left rendering needs testing, and Latin uses modern technical vocabulary. Chuvash deferred because terminology requires additional research. No release binaries published.
